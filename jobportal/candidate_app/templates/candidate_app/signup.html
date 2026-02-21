@@ -1,0 +1,25 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center><h1>Candidate Signup</h1></center>
+    <center>
+        <form action="" method="post">
+            {% csrf_token %}
+            <input type="text" name="username" placeholder="Enter username" required><br><br>
+            <input type="text" name="fullname" placeholder="Enter fullname" required><br><br>
+            <input type="text" name="email" placeholder="Enter email" required><br><br>
+            <input type="text" name="phone" placeholder="Enter phone" required><br><br>
+            <input type="text" name="password" placeholder="Enter password" required><br><br>
+            <button>Signup</button>
+
+        </form>
+    </center>
+</body>
+</html>

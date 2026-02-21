@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    </a>
+    <center>
+        <h1>Update Profile</h1>
+    </center>
+    <center>
+        <form action="" method="post" enctype="multipart/form-data">
+            {% csrf_token %}
+            <textarea name="bio" placeholder="Enter bio" required></textarea><br>
+            <textarea name="address" placeholder="Enter address" required></textarea><br>
+            <input type="text" name="city" placeholder="Enter city" required><br>
+            <input type="text" name="state" placeholder="Enter state" required><br>
+            <input type="file" name="image"><br>
+            <button>Update</button>
+        </form>
+    </center>
+</body>
+
+</html>

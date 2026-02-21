@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <center>
+        <h1>Job Deatil</h1>
+    </center>
+    <center>
+        <form action="" enctype="multipart/form-data">
+            {% csrf_token %}
+
+            <input type="text" name="company_name" placeholder="Enter company address" required><br>
+            <textarea name="company_address" placeholder="Enter company address" required></textarea>
+            <input type="file" name="company_image" required><br>
+            <input type="text" name="job_role" placeholder="Enter job role"><br>
+            <textarea name="job_description"></textarea>
+            <textarea name="skills" placeholder="Enter skills" required></textarea><br>
+            <input type="text" name="salary" placeholder="Enter salary" required><br>
+            <input type="text" name="experience" placeholder="enter experience" required><br>
+            <input type="text " name="qualification" placeholder="enter qualification" required><br>
+            <input type="text" name="vacany" placeholder="enter vacancy" required><br>
+            <input type="text" name="employeement_type" placeholder="enter employeement type"><br>
+            <input type="text" name="location" placeholder="enter location" required><br>
+            <input type="text" name="industry" placeholder="enter industry type" required><br>
+            <input type="date" name="job_posted" required><br>
+            <input type="date" name="last_date" required><br>
+            <textarea name="hiring_ptocess" placeholder="enter hiring process" required></textarea>
+        </form>
+    </center>
+</body>
+
+</html>

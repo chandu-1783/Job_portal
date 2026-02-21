@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <a href="{% url 'recruiter_profile_update' %}">
+        <h2>Update</h2></a>
+    <h2>Name: {{name}}</h2>
+    <h2>Email: {{email}}</h2>
+    <h2>Bio: {{bio}}</h2>
+    <h2>Address: {{address}}</h2>
+    <img height="400px" src="{{ profile_pic.url }}" alt="">
+</body>
+
+</html>
